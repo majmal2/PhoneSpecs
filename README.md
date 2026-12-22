@@ -3,7 +3,7 @@
 A Flutter smartphone specification and side-by-side comparison application covering **Apple**, **Google**, and **Samsung** devices from **2007 to 2026**. Created by **Mahnoor Ajmal** for **IT 315: Mobile Development**.
 
 ## 🌐 Live App Preview
-Try the app directly in your browser—no emulator or app store download required:
+Try the app directly in your browser. No emulator or app store download required:
 👉 **[Launch PhoneSpecs](https://majmal2.github.io/PhoneSpecs/)**
 
 ---
@@ -20,7 +20,7 @@ Try the app directly in your browser—no emulator or app store download require
 ## 📲 Install on Your Device (No Browser Needed)
 You can install **PhoneSpecs** directly to your home screen or desktop so it opens full-screen like a native app without revisiting the browser link every time.
 
-### Android (Chrome) — Step-by-Step
+### Android (Chrome) Step-by-Step
 
 | 1. Open Chrome Menu (`⋮`) | 2. Tap Add to Home Screen | 3. App Installed |
 | :---: | :---: | :---: |
